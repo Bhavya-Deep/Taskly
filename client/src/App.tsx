@@ -33,8 +33,8 @@ export default function App() {
   return (
     <div className="min-h-screen bg-gray-50 flex items-start justify-center pt-16 px-4">
       <div className="w-full max-w-md">
-        <h1 className="text-2xl font-semibold text-gray-900 mb-2">Tasks</h1>
-        <p className="text-sm text-gray-500 mb-6">Built with TypeScript + MERN</p>
+        <h1 className="text-5xl text-center font-semibold text-gray-900 mb-2">Tasks</h1>
+        <p className="text-sm text-center text-gray-500 mb-6">Built with TypeScript + MERN</p>
 
         <TaskForm onAdd={handleAdd} />
 
