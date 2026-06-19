@@ -1,7 +1,7 @@
 import axios from "axios";
 import { Task } from "../types/task";
 
-const BASE = "http://localhost:5000/api/tasks";
+const BASE = "taskly-2xkv-cq737iimk-bhavya-deeps-projects.vercel.app";
 
 // Return type is Promise<Task[]> — TypeScript enforces this
 export const fetchTasks = (): Promise<Task[]> =>
